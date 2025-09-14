@@ -52,10 +52,10 @@
     </style>
 </head>
 <body>
-    <h1>�� Receipt Scanner Support</h1>
+    <h1>Receipt Scanner Support</h1>
     
     <div class="contact">
-        <h2>�� Contact Us</h2>
+        <h2>Contact Us</h2>
         <p><strong>Email:</strong> <a href="mailto:yuhui.w.wang@gmail.com">yuhui.w.wang@gmail.com</a></p>
         <p>We typically respond within 24 hours.</p>
     </div>
